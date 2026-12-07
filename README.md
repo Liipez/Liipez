@@ -100,8 +100,8 @@ Transformo café em código ☕💻 e ideias em projetos reais.
 
 ### 📊 GitHub em ação | GitHub Activity
 <div align="left">
-  <img height="170" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=Liipez&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Liipez&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" alt="Estatísticas do GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Liipez&theme=tokyonight" />
+  <img height="170" alt="Linguagens mais usadas" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Liipez&theme=tokyonight" />
 </div>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Liipez&theme=tokyonight&hide_border=true" height="170" alt="Streak do GitHub" />
