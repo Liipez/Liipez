@@ -1,8 +1,12 @@
 <h1 align="left">E aí, tudo certo? 👋</h1>
 
 <p align="left">
-Sou <strong>Luiz Felipe</strong>, um estudante de <strong>Engenharia de Software</strong> que transforma café em código ☕💻. <br>
-Apaixonado por tecnologia, adoro explorar linguagens, frameworks e transformar ideias em projetos reais!
+Sou <strong>Luiz Felipe</strong>, estudante de <strong>Engenharia de Software</strong> com foco em <strong>Java (Spring Boot) e desenvolvimento web</strong>. <br>
+Transformo café em código ☕💻 e ideias em projetos reais.
+</p>
+
+<p align="left">
+🇺🇸 <em>Software Engineering student focused on Java (Spring Boot) and web development, looking for my first opportunity as a developer.</em>
 </p>
 
 ---
@@ -17,6 +21,22 @@ Apaixonado por tecnologia, adoro explorar linguagens, frameworks e transformar i
 🇧🇷 Português: nativo
 🇺🇸 Inglês: básico / intermediário (em constante evolução)
 📍 Localização: Brasil 🇧🇷
+
+<details>
+<summary>🇺🇸 <strong>About me (English)</strong></summary>
+
+- 👨‍💻 Currently studying: **Java (Spring Boot), Python, JavaScript, HTML, CSS, MySQL and MongoDB**
+- 🎯 Goal: become a full stack developer and contribute to open source projects
+- 🧠 Curious, focused on learning, growing and solving problems with code
+- 💼 Looking for my first professional opportunity in software development
+- 🌍 Languages: Portuguese (native) · English (basic / intermediate, improving every day)
+- 📍 Location: Brazil 🇧🇷
+
+</details>
+
+### 🔭 Em andamento | Currently building
+
+- 💬 [ChatIA-Desktopp](https://github.com/Liipez/ChatIA-Desktopp) — aplicativo desktop de chat com IA, em Java *(Java desktop AI chat app)*
 
 
 ---
@@ -79,6 +99,13 @@ Apaixonado por tecnologia, adoro explorar linguagens, frameworks e transformar i
 ---
 
 ### 📊 GitHub em ação | GitHub Activity
+<div align="left">
+  <img height="170" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=Liipez&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="170" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Liipez&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Liipez&theme=tokyonight&hide_border=true" height="170" alt="Streak do GitHub" />
+
 ![snake gif](https://raw.githubusercontent.com/Liipez/Liipez/output/github-contribution-grid-snake.svg)
 
 
