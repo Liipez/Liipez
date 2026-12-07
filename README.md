@@ -69,7 +69,7 @@ Apaixonado por tecnologia, adoro explorar linguagens, frameworks e transformar i
 |---|---|---|
 | [ChatIA-Desktopp](https://github.com/Liipez/ChatIA-Desktopp) | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) | Aplicativo desktop de chat com IA |
 | [controle-medicamentos](https://github.com/Liipez/controle-medicamentos) | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) | Sistema para controle de medicamentos |
-| [Padaria](https://github.com/Liipez/Padaria) · [padaria-front](https://github.com/Liipez/padaria-front) | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) | Sistema de padaria: back-end em Java e interface web |
+| [Brasília Participa](https://github.com/matheussss237/Brasilia-Participa) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) | Projeto em equipe, com repositório na conta de um colega |
 | [QuintaFeira-IA](https://github.com/Liipez/QuintaFeira-IA) | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) | Assistente de IA em Python |
 | [Caffe-lovers](https://github.com/Liipez/Caffe-lovers) | ![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) | Site para uma cafeteria |
 | [Portifolio](https://github.com/Liipez/Portifolio) | ![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) | Meu portfólio online — [ver site](https://liipez.github.io/Portifolio/) |
