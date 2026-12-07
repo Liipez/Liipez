@@ -87,6 +87,10 @@ Apaixonado por tecnologia, adoro explorar linguagens, frameworks e transformar i
 ### 🌐 Vamos nos conectar? | Let’s connect!
 
 <div align="left">
+  <a href="https://www.linkedin.com/in/luiz-felipe-rodrigues-gusm%C3%A3o-5462b234b" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge" />
+  </a>
+
   <a href="mailto:lipegus77@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-red?logo=gmail&style=for-the-badge" />
   </a>
