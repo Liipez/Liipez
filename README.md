@@ -6,7 +6,7 @@ Transformo café em código ☕💻 e ideias em projetos reais.
 </p>
 
 <p align="left">
-🇺🇸 <em>Software Engineering student focused on Java (Spring Boot) and web development, looking for my first opportunity as a developer.</em>
+<strong>EN</strong> · <em>Software Engineering student focused on Java (Spring Boot) and web development, looking for my first opportunity as a developer.</em>
 </p>
 
 ---
@@ -18,19 +18,19 @@ Transformo café em código ☕💻 e ideias em projetos reais.
 - 🧠 Perfil curioso, focado em aprender, evoluir e resolver problemas com código
 - 💼 Em busca da primeira oportunidade profissional na área de desenvolvimento
 - 🌍 Idiomas:
-🇧🇷 Português: nativo
-🇺🇸 Inglês: básico / intermediário (em constante evolução)
-📍 Localização: Brasil 🇧🇷
+**PT** · Português: nativo
+**EN** · Inglês: básico / intermediário (em constante evolução)
+📍 Localização: Brasil
 
 <details>
-<summary>🇺🇸 <strong>About me (English)</strong></summary>
+<summary>🌐 <strong>About me (English)</strong></summary>
 
 - 👨‍💻 Currently studying: **Java (Spring Boot), Python, JavaScript, HTML, CSS, MySQL and MongoDB**
 - 🎯 Goal: become a full stack developer and contribute to open source projects
 - 🧠 Curious, focused on learning, growing and solving problems with code
 - 💼 Looking for my first professional opportunity in software development
 - 🌍 Languages: Portuguese (native) · English (basic / intermediate, improving every day)
-- 📍 Location: Brazil 🇧🇷
+- 📍 Location: Brazil
 
 </details>
 
