@@ -19,7 +19,7 @@ Transformo café em código ☕💻 e ideias em projetos reais.
 - 💼 Em busca da primeira oportunidade profissional na área de desenvolvimento
 - 🌍 Idiomas:
 **PT** · Português: nativo
-**EN** · Inglês: básico / intermediário (em constante evolução)
+**EN** · Inglês: intermediário (em constante evolução)
 **ES** · Espanhol: básico
 📍 Localização: Brasil
 
