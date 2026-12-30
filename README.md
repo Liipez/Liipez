@@ -114,7 +114,7 @@ Transformo café em código ☕💻 e ideias em projetos reais.
 ### 🌐 Vamos nos conectar? | Let’s connect!
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/luiz-felipe-rodrigues-gusm%C3%A3o-5462b234b" target="_blank">
+  <a href="https://www.linkedin.com/in/luiz-felipe-rodrigues-gusmao" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge" />
   </a>
 
