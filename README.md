@@ -36,7 +36,7 @@ Transformo café em código ☕💻 e ideias em projetos reais.
 
 ### 🔭 Em andamento | Currently building
 
-- 💬 [ChatIA-Desktopp](https://github.com/Liipez/ChatIA-Desktopp) — aplicativo desktop de chat com IA, em Java *(Java desktop AI chat app)*
+- 💬 [HyvexIA-Desktopp](https://github.com/Liipez/hyvexIA-Desktopp) — aplicativo desktop de chat com IA, em Java *(Java desktop AI chat app)*
 
 
 ---
