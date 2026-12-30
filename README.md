@@ -20,6 +20,7 @@ Transformo café em código ☕💻 e ideias em projetos reais.
 - 🌍 Idiomas:
 **PT** · Português: nativo
 **EN** · Inglês: básico / intermediário (em constante evolução)
+**ES** · Espanhol: básico
 📍 Localização: Brasil
 
 <details>
@@ -29,7 +30,7 @@ Transformo café em código ☕💻 e ideias em projetos reais.
 - 🎯 Goal: become a full stack developer and contribute to open source projects
 - 🧠 Curious, focused on learning, growing and solving problems with code
 - 💼 Looking for my first professional opportunity in software development
-- 🌍 Languages: Portuguese (native) · English (basic / intermediate, improving every day)
+- 🌍 Languages: Portuguese (native) · English (basic / intermediate, improving every day) · Spanish (basic)
 - 📍 Location: Brazil
 
 </details>
