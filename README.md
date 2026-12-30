@@ -87,7 +87,7 @@ Transformo café em código ☕💻 e ideias em projetos reais.
 
 | Projeto | Stack | Descrição |
 |---|---|---|
-| [ChatIA-Desktopp](https://github.com/Liipez/ChatIA-Desktopp) | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) | Aplicativo desktop de chat com IA |
+| [HyvexIA-Desktopp](https://github.com/Liipez/hyvexIA-Desktop) | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) | Aplicativo desktop de chat com IA |
 | [controle-medicamentos](https://github.com/Liipez/controle-medicamentos) | ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) | Sistema para controle de medicamentos |
 | [Brasília Participa](https://github.com/Liipez/Brasilia-Participa) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) | Projeto acadêmico em equipe; Portal de Participação Cidadã |
 | [QuintaFeira-IA](https://github.com/Liipez/QuintaFeira-IA) | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) | Assistente de IA em Python |
