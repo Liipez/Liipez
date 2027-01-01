@@ -21,6 +21,7 @@ Transformo café em código ☕💻 e ideias em projetos reais.
 **PT** · Português: nativo
 **EN** · Inglês: intermediário (em constante evolução)
 **ES** · Espanhol: básico
+  
 📍 Localização: Brasil
 
 <details>
